@@ -446,7 +446,7 @@ const CONFIG = {
     maps: "https://maps.google.com"                 // link Google Maps
   },
   rispondiEntro: "10 gennaio",                      // PLACEHOLDER
-  musica: "carillon.mp3",                           // file .mp3 (vuoto = carillon generato dalla pagina)
+  musica: "musica-prova.mp3",                       // file .mp3 (vuoto = carillon generato dalla pagina)
   foto: "foto-sonia.jpg",
   foto2: "foto-sonia-2.jpg",                        // seconda foto (sezione della data)                                         // percorso/URL della foto (vuoto = segnaposto)
   endpoint: "https://script.google.com/macros/s/AKfycbyvGYuq_NhCl9_exGrrxjmfCc9NO7jstcHi448HB06-79d5nqymbHQ_aouRq8uxp_HA/exec"                                      // URL dove salvare le risposte (da collegare)
@@ -577,7 +577,7 @@ function startMusic(){
   try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch(e){}
   try {
     if (CONFIG.musica){
-      const a = new Audio(CONFIG.musica); a.loop = true; a.volume = .6;
+      const a = new Audio(CONFIG.musica); a.loop = true; a.volume = .4;
       music = { play(){ a.play().catch(()=>{}); }, pause(){ a.pause(); } };
     } else music = musicBox();
     if (music){ music.play(); musicBtn.hidden = false; }
