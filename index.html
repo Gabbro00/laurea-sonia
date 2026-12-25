@@ -350,16 +350,16 @@ footer span{color:var(--gold)}
       <p class="motto">In alto gli obiettivi, i calici e i sogni… perché la vita, nonostante tutto, merita di essere celebrata.</p>
 
       <div class="grid">
-        <div class="tile"><p class="label">Data</p><p class="val" data-bind="data-lunga">23 gennaio 2027</p></div>
-        <div class="tile"><p class="label">Orario</p><p class="val" data-bind="ora">20:00</p></div>
+        <div class="tile"><p class="label">Data</p><p class="val" data-bind="data-lunga">15 gennaio 2027</p></div>
+        <div class="tile"><p class="label">Orario</p><p class="val" data-bind="ora">dalle 20:00</p></div>
         <div class="tile wide"><p class="label">Laurea in</p><p class="val" data-bind="corso">Scienze dell'educazione e della formazione</p></div>
       </div>
 
       <div class="where">
         <p class="label">Dove festeggeremo</p>
-        <h3 data-bind="luogo-nome">Nome della location</h3>
-        <p data-bind="luogo-indirizzo">Indirizzo, Città</p>
-        <a class="link-btn" id="maps" href="https://maps.google.com" target="_blank" rel="noopener">Apri in Maps →</a>
+        <h3 data-bind="luogo-nome">Ristorante L'Uorto</h3>
+        <p data-bind="luogo-indirizzo">Via Orto del Conte 2, Policastro Bussentino (SA)</p>
+        <a class="link-btn" id="maps" href="https://maps.app.goo.gl/G8qbPxnBE6UjhdFL8" target="_blank" rel="noopener">Apri in Maps →</a>
       </div>
 
       <div class="countdown" aria-label="Conto alla rovescia">
@@ -438,12 +438,12 @@ const CONFIG = {
   nome: "Sonia",
   cognome: "Sorrentino",
   corso: "Scienze dell'educazione e della formazione",
-  data: { giorno: 23, mese: 1, anno: 2027 },      // PLACEHOLDER
-  ora: "20:00",                                     // PLACEHOLDER
+  data: { giorno: 15, mese: 1, anno: 2027 },
+  ora: "20:00",                                     // ora di inizio: sulla pagina diventa "dalle 20:00"
   luogo: {
-    nome: "Nome della location",                    // PLACEHOLDER
-    indirizzo: "Indirizzo, Città",                  // PLACEHOLDER
-    maps: "https://maps.google.com"                 // link Google Maps
+    nome: "Ristorante L'Uorto",
+    indirizzo: "Via Orto del Conte 2, Policastro Bussentino (SA)",
+    maps: "https://maps.app.goo.gl/G8qbPxnBE6UjhdFL8"                 // link Google Maps
   },
   rispondiEntro: "10 gennaio",                      // PLACEHOLDER
   musica: "musica-prova.mp3",                       // file .mp3 (vuoto = carillon generato dalla pagina)
@@ -465,7 +465,7 @@ const binds = {
   "anno": D.anno,
   "corso": CONFIG.corso,
   "data-lunga": `${D.giorno} ${MESI[D.mese-1]} ${D.anno}`,
-  "ora": CONFIG.ora,
+  "ora": "dalle " + CONFIG.ora,
   "luogo-nome": CONFIG.luogo.nome,
   "luogo-indirizzo": CONFIG.luogo.indirizzo,
   "entro": CONFIG.rispondiEntro
