@@ -10,7 +10,9 @@
  */
 
 const SCHEDA = 'Risposte';
-const CHIAVE_VISTA = 'rose-bjk4iexca6';
+// La chiave vera va scritta SOLO in Apps Script, mai qui: il repository è pubblico.
+// Vuota = pagina delle risposte disattivata.
+const CHIAVE_VISTA = '';
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
