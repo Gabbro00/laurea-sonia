@@ -107,7 +107,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .label{font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-d)}
 .script-title{font-family:var(--script);font-weight:400;font-size:clamp(46px,13vw,60px);line-height:1.05;margin:14px 0 10px;color:var(--ink)}
 .lead{font-size:19px;line-height:1.5;color:#3a302d}
-.lead strong{font-weight:700;color:var(--ink)}
+.lead strong{font-weight:700;color:var(--ink);white-space:nowrap}
+.lead .entro{display:block;margin-top:8px}
 .lead2{margin-top:10px}
 .motto-orn{display:block;width:120px;height:12px;margin:20px auto 12px}
 .motto{font-style:italic;font-size:21px;line-height:1.45;color:var(--red-d);padding:0 6px}
@@ -378,7 +379,7 @@ footer span{color:var(--gold)}
       <svg class="laurel top"></svg>
       <p class="label">Mi farà davvero piacere</p>
       <h2 class="script-title">Ci sarai?</h2>
-      <p class="lead">La tua presenza renderà questa giornata ancora più speciale. Fammi sapere <strong>entro <span data-bind="entro">l'8 gennaio</span></strong>.</p>
+      <p class="lead">La tua presenza renderà questa giornata ancora più speciale. <span class="entro">Fammi sapere <strong>entro <span data-bind="entro">l'8 gennaio</span></strong>.</span></p>
 
       <form id="form" novalidate>
         <div class="field">
